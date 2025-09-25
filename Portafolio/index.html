@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ESTUDIANTES DEL IC.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-logo">ESTUDIANTES DEL IC.</div>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#integrantes">Integrantes</a></li>
+      <li><a href="#proyecto">Proyecto</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="inicio" class="hero">
+    <h1>¡Conoce a nuestro equipo!</h1>
+    <p>4 Estudiantes apasionados por la tecnología, el diseño y la innovación.</p>
+  </section>
+
+  <!-- Integrantes -->
+  <section id="integrantes" class="integrantes">
+    <h2>Nuestros Integrantes</h2>
+    <div class="cards-container">
+      <!-- Tarjeta 1 -->
+      <div class="card">
+        <img src="fotos/danny.jpg" alt="Estudiante 1">
+        <h3>Danny Luis Aliaga Meza</h3>
+        <p class="role">Desarrollador Frontend</p>
+        <p class="bio-short">Estudiante de Desarrollo de Sistemas, con aprendizaje en HTML, CSS y JavaScript, le gusta crear interfaces intuitivas y atractivas. En su tiempo libre, diseña plantillas y aprende sobre accesibilidad web.</p>
+        <div class="bio-full" style="display: none;">
+        <p><strong>Edad:</strong> 29 años</p>
+        <p><strong>Lugar de residencia:</strong> Satipo, Perú</p>
+        <p><strong>Correo:</strong> i2512852@continental.edu.pe</p>
+        <p><strong>Fecha de nacimiento:</strong> 24 de septiembre</p>
+        <p><strong>Estudios:</strong> Desarrollo de Sistemas de Informacion - IC</p>
+        <p><strong>Intereses:</strong> Diseño web, accesibilidad, UI/UX, JavaScript, React</p>
+        </div>     
+        <div class="socials">
+         <a href="https://www.facebook.com/share/16wt9Z2Mkj/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/946625216" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://linkedin.com/in/tuusuario" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/tuusuario" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+        <button class="btn-ver-mas" onclick="toggleBio(this)">Ver más</button>
+      </div>
+
+      <!-- Tarjeta 2 -->
+      <div class="card">
+        <img src="fotos/Hector.png" alt="Estudiante 2">
+        <h3>Hector Daniel Anco Cuellar</h3>
+        <p class="role">Desarrollador Backend</p>
+        <p class="bio-short">Estudiante de Desarrollo de Sistemas. Le apasiona construir sistemas escalables y seguros. Ha participado en eventos y proyectos open source. ¡Un crack en la terminal!</p>
+        <div class="bio-full" style="display: none;">
+        <p><strong>Edad:</strong> 29 años</p>
+        <p><strong>Lugar de residencia:</strong> Huancayo, Perú</p>
+        <p><strong>Correo:</strong> i2512929@continental.edu.pe</p>
+        <p><strong>Fecha de nacimiento:</strong> 10 de Octubre</p>
+        <p><strong>Estudios:</strong> Desarrollo de Sistemas de Informacion - IC</p>
+        <p><strong>Intereses:</strong> Node.js, Python, SQL, Docker</p>
+        </div>
+        <div class="socials">
+         <a href="https://www.facebook.com/daniel.ancocuellar" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/970220778" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://linkedin.com/in/tuusuario" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/tuusuario" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+        <button class="btn-ver-mas" onclick="toggleBio(this)">Ver más</button>
+      </div>
+
+      <!-- Tarjeta 3 -->
+      <div class="card">
+        <img src="fotos/cris.png" alt="Estudiante 3">
+        <h3>Cris Jordan Quispe Ortega</h3>
+        <p class="role">Desarrollador Frontend</p>
+        <p class="bio-short">Estudiante de Desarrollo de Sistemas y se enfoca en la experiencia de usuario. Domina Figma, Adobe XD y prototipado interactivo. Cree que el buen diseño no solo es bonito, sino funcional y accesible para todos.</p>
+        <div class="bio-full" style="display: none;">
+        <p><strong>Edad:</strong> 25 años</p>
+        <p><strong>Lugar de residencia:</strong> Huancayo, Perú</p>
+        <p><strong>Correo:</strong> i2512852@continental.edu.pe</p>
+        <p><strong>Fecha de nacimiento:</strong> 30 de Marzo</p>
+        <p><strong>Estudios:</strong> Desarrollo de Sistemas de Informacion - IC</p>
+        <p><strong>Intereses:</strong> Figma, Adobe XD, prototipado, usabilidad</p>
+        </div>
+        <div class="socials">
+         <a href="https://www.facebook.com/share/1EkVan4D9y/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/51915967987" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://linkedin.com/in/tuusuario" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/tuusuario" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+        <button class="btn-ver-mas" onclick="toggleBio(this)">Ver más</button>
+      </div>
+
+      <!-- Tarjeta 4 -->
+      <div class="card">
+        <img src="fotos/anderson.png" alt="Estudiante 4">
+        <h3>Anderson Freddy Palacin Laura</h3>
+        <p class="role">Desarrollador Backend</p>
+        <p class="bio-short">Estudiante de Desarrollo de Sistemas el encargado de integrar, desplegar y asegurar la calidad del software. Conoce Docker, pruebas automatizadas. Su lema: “Si no está automatizado, no está terminado”.</p>
+        <div class="bio-full" style="display: none;">
+        <p><strong>Edad:</strong> 21 años</p>
+        <p><strong>Lugar de residencia:</strong> Huancayo, Perú</p>
+        <p><strong>Correo:</strong> i2513096@continental.edu.pe</p>
+        <p><strong>Fecha de nacimiento:</strong> 20 de Noviembre</p>
+        <p><strong>Estudios:</strong> Desarrollo de Sistemas de Informacion - IC</p>
+        <p><strong>Intereses:</strong> CI/CD, Jenkins, Docker, pruebas automatizadas</p>
+        </div>
+        <div class="socials">
+         <a href="https://facebook.com/tuusuario" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/51915967987" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://linkedin.com/in/tuusuario" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/tuusuario" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+        <button class="btn-ver-mas" onclick="toggleBio(this)">Ver más</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyecto -->
+  <section id="proyecto" class="proyecto">
+    <h2>Nuestro Proyecto a Futuro</h2>
+    <p>Desarrollaremos una Plataforma Web para el Control de Inventario de la Empresa Novacentro Servicios Integrales SAC Huancayo - 2025 (Melaminas)</p>
+    <a href="#" class="btn">Proyecto en Proceso</a>
+    <div class="project-image-container">
+    <img src="fotos/logo.jpg"/>
+    </div>
+    </section>
+  <!-- Contacto -->
+  <section id="contacto" class="contacto">
+    <h2>¿Quieres contactarnos?</h2>
+    <p>Envíanos un mensaje o síguenos en nuestras redes.</p>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-discord"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Estudiantes del IC - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
